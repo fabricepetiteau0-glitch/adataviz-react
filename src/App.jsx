@@ -5,6 +5,10 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
- 
-
+ return (
+    <main>
+        <h1>AdataViz</h1>
+    </main>
+ );
+}
 export default App

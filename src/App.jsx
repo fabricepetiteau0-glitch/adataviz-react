@@ -1,8 +1,8 @@
 
 import { useState } from 'react';
 import './App.css'
-import Carte from './Carte.jsx';
-import Entete from './Entete.jsx'
+import Carte from './components/Carte.jsx';
+import Entete from './components/Entete.jsx'
 import { brutes } from './donnees.js';
 import { formaterDonnee } from './utils.js';
 import Recherche from './components/Recherche.jsx';
